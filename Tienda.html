@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>Tienda Virtual</title>
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="imagenes/icono.png" type="image/x-icon" />
+
+  <!-- Hojas de estilo externas -->
+  <link rel="stylesheet" href="Estilos/stylesPantallaPrincipal.css" />
+   
+  
+
+  
+</head>
+<body>
+
+  <div class="menu">
+    <a href="index.html">Inicio</a>
+   
+    <div class="dropdown">
+      <button class="dropbtn">Tienda ▼</button>
+      <div class="dropdown-content">
+        <a href="Portatiles.html">Portátiles</a>
+        <a href="#">Todo en uno</a>
+        <a href="#">Impresoras</a>
+        <a href="#">Accesorios</a>
+      </div>
+    </div>
+
+    <a href="login.html">Login</a>
+    <a href="Contacto.html">Contacto</a>
+  </div>
+  
+
+</body>
+
+<body>
+
+  <header>
+    <h1>Tienda Virtual de Tecnología</h1>
+  </header>
+
+  <nav>
+    <a href="Portatiles.html">Portatiles</a>
+    <a href="#">Todo en uno</a>
+    <a href="#">Impresoras</a>
+    <a href="#">Accesorios</a>
+  </nav>
+</body>
+ 
+<!---Estilos de tienda-->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #111111;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      color: rgb(252, 252, 252);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+       margin-top: 20px;
+    } 
+
+    nav {
+      background-color: #333;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .product {
+      background-color: rgb(255, 255, 255);
+      border: 1px solid #f7eded;
+      border-radius: 10px;
+      width: 250px;
+      margin: 15px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .product h3 {
+  color: black;
+}
+
+    .product img {
+      max-width: 100%;
+      height: 150px;
+    }
+
+    .product h3 {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    .product p {
+      color: #666;
+      margin: 5px 0;
+    }
+
+    .price {
+      color: #e60000;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .buy-button {
+      background-color: #007bff;
+      color: rgb(255, 255, 255);
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .buy-button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="container">
+    <div class="product">
+      <img src="https://cdn1.totalcommerce.cloud/linalca/product-image/es/portatil-hp-14_em0005la-ryzen3-7320u-8gb-512gb-ssd-14%22-linux-moonlight-azul-1.webp" alt="Portátil">
+      <h3>Portátil Lenovo i5</h3>
+      <p>8GB RAM - SSD 512GB</p>
+      <p class="price">$2.500.000</p>
+      <button class="buy-button">Comprar</button>
+    </div>
+
+    <div class="product">
+      <img src="https://http2.mlstatic.com/D_NQ_NP_815100-MLA32167036463_092019-O.webp" alt="Mouse">
+      <h3>Mouse Gamer RGB</h3>
+      <p>Alta precisión, luces LED</p>
+      <p class="price">$80.000</p>
+      <button class="buy-button">Comprar</button>
+    </div>
+
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTn0bGYqTBcC5Tt6FlijD2os8Cab4Q4pOfWA&s" alt="Audífonos">
+      <h3>Audífonos Bluetooth</h3>
+      <p>Batería de 24h, sonido envolvente</p>
+      <p class="price">$150.000</p>
+      <button class="buy-button">Comprar</button>
+    </div>
+  
+
+   <div class="product">
+      <img src="https://elpuntodelaimpresora.com/wp-content/uploads/2022/04/HP-TD1-R5-.1.gif"alt="Todo en uno">
+      <h3>Equipo Todo en uno hp</h3>
+      <p>Intel core i3-70600e</p>
+      <p class="price">$1'800.000</p>
+      <button class="buy-button">Comprar</button>
+    </div>
+  
+
+   <div class="product">
+      <img src="https://digitalmtx.com/wp-content/uploads/Disco-Estado-Solido-480gb-Kingston-A400-3311-2.webp" alt="Diso duro ssd">
+      <h3>Disco Duro Estado Solido SSD 480 GB Kingston</h3>
+      <p>Ssd 480 GB</p>
+      <p class="price">$450.000</p>
+      <button class="buy-button">Comprar</button>
+    </div>
+  
+
+   <div class="product">
+      <img src="https://andinotec.com/wp-content/uploads/2021/01/crucial250pcie.jpg" alt="Disco duro m2">
+      <h3>Disco Duro Solido M2</h3>
+      <p>DISCO DE ESTADO SOLIDO CRUCIAL SSD M2 250 GB</p>
+      <p class="price">$250.000</p>
+      <button class="buy-button">Comprar</button>
+    </div>
+
+    <div class="product">
+      <img src="https://www.ktronix.com/medias/198153015658-001-1400Wx1400H?context=bWFzdGVyfGltYWdlc3w1MDMyMnxpbWFnZS93ZWJwfGFHWmhMMmhoTnk4eE5EazNPRGM0TXprMk9UTXhNQzh4T1RneE5UTXdNVFUyTlRoZk1EQXhYekUwTURCWGVERTBNREJJfGQ3ZWMzNmNmMjAzOTNmYzFmZjAzNDlhN2Q4MjJiMmMzNzUwODYwODgyMTUxOTA0YmE5N2RhZTAwMGIxNzNiNGQ" alt="Portatil">
+      <h3>Portátil LENOVO 15.6" Pulgadas</h3>
+      <p>IdeaPad Slim 3 Táctil - Intel Core i5 - RAM 16GB</p>
+      <p class="price">$3'000.000</p>
+      <button class="buy-button">Comprar</button>
+    </div>
+
+    <div class="product">
+      <img src="https://www.mipcparquecentral.com/cdn/shop/files/imagen-impresora_epson_l3250_wifi_multifuncional_con_sistema_de_tinta_continua-2224895-0-0-0-100.jpg?v=1709781845" alt="Impresoras">
+      <h3>Impresora Epson L3250 Wifi</h3>
+      <p>Multifuncional con Sistema de Tinta Continua</p>
+      <p class="price">$880.000</p>
+      <button class="buy-button">Comprar</button>
+    </div>
+
+
+</body>
+</html>
+
